@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajina N | Python Developer Portfolio</title>
+    <meta name="description" content="Professional portfolio of Ajina N, a Python Developer specializing in backend development, API integration, data engineering, and automation. View projects and get in touch.">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-ring"></div>
+            <div class="loader-logo">
+                <span class="logo-accent">&lt;</span>AJINA<span class="logo-accent">.PY /&gt;</span>
+            </div>
+            <p class="loader-text">Initializing Python Environment...</p>
+        </div>
+    </div>
+
+    <!-- Background Animated Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar-container">
+        <nav class="navbar" id="navbar">
+            <a href="#home" class="nav-logo">
+                <span class="logo-symbol"><i class="fa-brands fa-python"></i></span>
+                <span class="logo-text">AJINA<span class="logo-sub">.PY</span></span>
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Theme Toggle Button -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-moon moon-icon"></i>
+                    <i class="fa-solid fa-sun sun-icon"></i>
+                </button>
+                <!-- Mobile Hamburger Menu Button -->
+                <button class="hamburger" id="hamburger-btn" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        
+        <!-- Hero Section -->
+        <section id="home" class="hero-section full-screen">
+            <div class="container hero-grid">
+                <div class="hero-content fade-in-up">
+                    <div class="badge-tag">
+                        <span class="badge-icon"><i class="fa-brands fa-python"></i></span>
+                        <span class="badge-text">Python Developer & Backend Engineer</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Ajina N.</span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I develop <span class="typing-text" id="typing-text" data-words='["scalable backend pipelines", "high-performance REST APIs", "robust automation scripts", "intelligent ML workflows"]'>scalable backend pipelines</span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-desc">
+                        A passionate Python specialist dedicated to writing clean, optimized, and maintainable code. I bridge the gap between complex algorithms and seamless production environments.
+                    </p>
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>View My Work</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <span class="social-label">Connect:</span>
+                        <a href="https://github.com" target="_blank" rel="noopener" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://linkedin.com" target="_blank" rel="noopener" class="social-icon" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="https://instagram.com/_ajiz.__" target="_blank" rel="noopener" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="mailto:ajinaaji1106@gmail.com" class="social-icon" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual fade-in-up delay-2">
+                    <div class="image-wrapper glass-card">
+                        <img src="assets/profile.jpg" alt="Ajina N. Profile Photo" class="profile-img">
+                        <!-- Orbiting Badges -->
+                        <div class="orbit-badge badge-py" title="Python"><i class="fa-brands fa-python"></i></div>
+                        <div class="orbit-badge badge-db" title="SQL/Databases"><i class="fa-solid fa-database"></i></div>
+                        <div class="orbit-badge badge-api" title="APIs"><i class="fa-solid fa-network-wired"></i></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                    <span class="arrow"></span>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section section-padded scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Who I Am</span>
+                    <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-info glass-card">
+                        <h3>Passionate about Python & Clean Code</h3>
+                        <p>
+                            I am a Python Developer with a strong focus on building efficient, secure, and modern software architectures. I specialize in backend services, automation scripts, and database optimization.
+                        </p>
+                        <p>
+                            My development philosophy centers around **readability, modular design, and robust error handling**. I enjoy solving challenging logical problems and turning them into streamlined, automated workflows.
+                        </p>
+                        
+                        <div class="personal-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Name:</span>
+                                <span class="detail-value">Ajina N</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Email:</span>
+                                <span class="detail-value"><a href="mailto:ajinaaji1106@gmail.com">ajinaaji1106@gmail.com</a></span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Role:</span>
+                                <span class="detail-value">Python Developer</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Location:</span>
+                                <span class="detail-value">Remote / India</span>
+                            </div>
+                        </div>
+
+                        <div class="about-actions">
+                            <a href="assets/Ajina_N_Resume.pdf" download="Ajina_N_Resume.pdf" class="btn btn-primary btn-icon">
+                                <i class="fa-solid fa-download"></i>
+                                <span>Download Resume</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="about-cards-container">
+                        <div class="about-card glass-card">
+                            <div class="card-icon"><i class="fa-solid fa-code"></i></div>
+                            <h4>Clean Architecture</h4>
+                            <p>Writing standardized PEP 8 compliant code designed for scalability and maintainability.</p>
+                        </div>
+                        <div class="about-card glass-card">
+                            <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+                            <h4>Performance First</h4>
+                            <p>Optimizing database queries, algorithm complexities, and memory usage for maximum efficiency.</p>
+                        </div>
+                        <div class="about-card glass-card">
+                            <div class="card-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                            <h4>Security Centric</h4>
+                            <p>Implementing reliable auth mechanisms, inputs sanitization, and data encryption standards.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section section-padded glass-bg-alt scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">My Capabilities</span>
+                    <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Python & Frameworks -->
+                    <div class="skills-category glass-card">
+                        <h3><i class="fa-brands fa-python category-icon"></i> Core Python & Backend</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Python Core (OOPs, Asyncio)</span>
+                                <span class="skill-percentage">95%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 95%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>FastAPI / Flask</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Django Framework</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 85%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Databases & Caching -->
+                    <div class="skills-category glass-card">
+                        <h3><i class="fa-solid fa-database category-icon"></i> Databases & Storage</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>PostgreSQL / MySQL</span>
+                                <span class="skill-percentage">88%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 88%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>MongoDB / Redis</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>SQLAlchemy / Django ORM</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 90%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Devops & Tools -->
+                    <div class="skills-category glass-card">
+                        <h3><i class="fa-solid fa-toolbox category-icon"></i> Tooling & Cloud</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Git & Version Control</span>
+                                <span class="skill-percentage">92%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 92%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Docker Containerization</span>
+                                <span class="skill-percentage">82%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 82%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Linux / Bash Scripting</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 85%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Automation & Libraries -->
+                    <div class="skills-category glass-card">
+                        <h3><i class="fa-solid fa-cogs category-icon"></i> Automation & Libraries</h3>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Pandas & Data Processing</span>
+                                <span class="skill-percentage">85%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 85%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Web Scraping (BeautifulSoup/Scrapy)</span>
+                                <span class="skill-percentage">90%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span>Celery Task Queue</span>
+                                <span class="skill-percentage">80%</span>
+                            </div>
+                            <div class="progress-bar-bg">
+                                <div class="progress-bar-fill" style="--width: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section section-padded scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">What I Offer</span>
+                    <h2 class="section-title">My <span class="gradient-text">Services</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fa-solid fa-gears"></i></div>
+                        <h3>Backend API Development</h3>
+                        <p>Designing secure, fast, and structured RESTful and GraphQL APIs using frameworks like FastAPI and Django REST framework.</p>
+                        <ul class="service-points">
+                            <li><i class="fa-solid fa-check check-icon"></i> Auto-documented APIs</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> JWT / OAuth2 Authentication</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> High-performance DB queries</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+                        <h3>Web Scraping & Extraction</h3>
+                        <p>Constructing high-speed web scrapers and crawlers capable of bypassing modern anti-scraping controls to aggregate web data.</p>
+                        <ul class="service-points">
+                            <li><i class="fa-solid fa-check check-icon"></i> Multi-threaded crawlers</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> HTML, JSON & API parsing</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> Headless browser automation</li>
+                        </ul>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card glass-card">
+                        <div class="service-icon"><i class="fa-solid fa-arrows-spin"></i></div>
+                        <h3>Task Automation & Scripting</h3>
+                        <p>Automating repetitive daily operations, processing large logs, file conversions, and system management using customized Python scripts.</p>
+                        <ul class="service-points">
+                            <li><i class="fa-solid fa-check check-icon"></i> Scheduled Cron jobs</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> File & Folder sync scripts</li>
+                            <li><i class="fa-solid fa-check check-icon"></i> Custom email automation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section section-padded glass-bg-alt scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Showcase</span>
+                    <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-container">
+                            <img src="assets/project_analytics.png" alt="PyAnalytica Dashboard Screenshot" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="project-tag">FastAPI</span>
+                                <span class="project-tag">Pandas</span>
+                                <span class="project-tag">PostgreSQL</span>
+                            </div>
+                            <h3>PyAnalytica: Data Pipeline</h3>
+                            <p>An enterprise-grade Python data ingestion pipeline. Scraping web sources automatically, processing messy raw logs, and offering a dynamic charts API.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-container">
+                            <img src="assets/project_api.png" alt="FastAPI Secure Gateway Screenshot" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="project-tag">FastAPI</span>
+                                <span class="project-tag">Redis</span>
+                                <span class="project-tag">Docker</span>
+                            </div>
+                            <h3>Secure API Gateway Proxy</h3>
+                            <p>High-speed REST API proxy built with FastAPI. Featuring sub-millisecond route resolution, Redis rate-limiting, JWT authentication, and log tracing.</p>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card glass-card">
+                        <div class="project-image-container">
+                            <img src="assets/project_ml.png" alt="NeuroFlow Dashboard Screenshot" class="project-img">
+                            <div class="project-overlay">
+                                <a href="https://github.com" target="_blank" rel="noopener" class="project-link" aria-label="GitHub Repository"><i class="fa-brands fa-github"></i></a>
+                                <a href="#" class="project-link" aria-label="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-tags">
+                                <span class="project-tag">Flask</span>
+                                <span class="project-tag">PyTorch</span>
+                                <span class="project-tag">Chart.js</span>
+                            </div>
+                            <h3>NeuroFlow Training Hub</h3>
+                            <p>A graphical training monitoring utility. Tracks model loss/accuracy curves in real-time, displays weight distributions, and manages training epochs.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section section-padded scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Academic Journey</span>
+                    <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2021 - 2024</div>
+                        <div class="timeline-content glass-card">
+                            <h3>Bachelor of Science in Computer Science</h3>
+                            <p class="timeline-location"><i class="fa-solid fa-building-columns"></i> University / College</p>
+                            <p>Focused on Core Computer Science principles including Algorithms, Data Structures, Object-Oriented Programming, and Software Engineering methodologies.</p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2019 - 2021</div>
+                        <div class="timeline-content glass-card">
+                            <h3>Higher Secondary Education</h3>
+                            <p class="timeline-location"><i class="fa-solid fa-building-columns"></i> School Academy</p>
+                            <p>Majored in Mathematics, Physics, and Computer Science with top honors. Developed early projects using Basic Python and SQL databases.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section section-padded glass-bg-alt scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Contact <span class="gradient-text">Me</span></h2>
+                    <div class="header-line"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <!-- Contact Cards -->
+                    <div class="contact-info-container">
+                        <div class="contact-info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Me</h4>
+                                <p><a href="mailto:ajinaaji1106@gmail.com">ajinaaji1106@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Kerala, India (Open to Remote work)</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-card glass-card">
+                            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+                            <div>
+                                <h4>Working Hours</h4>
+                                <p>Mon - Fri: 9:00 AM - 6:00 PM IST</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-container glass-card">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Your Email</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Your Message</label>
+                                <textarea id="message" name="message" rows="5" required placeholder="Write your message here..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                                <span>Send Message</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                            <div id="form-feedback" class="form-feedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-logo-section">
+                    <a href="#home" class="footer-logo">
+                        <i class="fa-brands fa-python logo-icon"></i>
+                        AJINA<span class="logo-accent">.PY</span>
+                    </a>
+                    <p>Creating highly optimized Python scripts, scalable REST APIs, and modern visual dashboards.</p>
+                </div>
+                <div class="footer-links-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact-section">
+                    <h4>Direct Contact</h4>
+                    <p>Interested in collaboration? Feel free to reach out directly.</p>
+                    <p class="footer-email"><i class="fa-solid fa-envelope"></i> ajinaaji1106@gmail.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-divider"></div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 AJINA N. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://instagram.com/_ajiz.__" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="mailto:ajinaaji1106@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Back to Top Button -->
+        <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+            <i class="fa-solid fa-arrow-up"></i>
+        </button>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="app.js"></script>
+</body>
+</html>

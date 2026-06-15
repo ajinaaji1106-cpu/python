@@ -1,0 +1,17 @@
+{
+  "name": "ajina-n-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website of Ajina N - Python Developer & Backend Engineer",
+  "main": "app.js",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "portfolio",
+    "python-developer",
+    "backend-engineer"
+  ],
+  "author": "Ajina N",
+  "license": "MIT"
+}
